@@ -1,0 +1,7 @@
+numpy
+pandas>=2.2
+matplotlib
+scikit-learn>=1.5
+lightgbm>=4.5
+kagglehub
+jupyter
